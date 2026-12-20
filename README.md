@@ -116,3 +116,31 @@ and AI Agents.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=asem87&theme=transparent&hide_border=true&ring=3498db&fire=3498db&currStreakLabel=3498db"/>
 </p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/asem87" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://asem87.github.io/portf/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  📧 Feel free to connect with me for collaborations, opportunities, and interesting projects.
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning, Building, and Innovating with AI."</i>
+</p>
