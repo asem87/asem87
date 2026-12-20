@@ -34,3 +34,33 @@ majoring in Artificial Intelligence.
 
 💡 <b>My Philosophy:</b> Turning data into knowledge and knowledge into impact.
 </p>
+
+
+---
+
+<h2 align="left">🛠️ Tech Stack & Tools</h2>
+
+<h3 align="left">Programming Languages</h3>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github" />
+</p>
+
+<h3 align="left">Data Science & Machine Learning</h3>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,sklearn" />
+</p>
+
+<h3 align="left">Data Analysis & Visualization</h3>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=pandas,matplotlib" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+<h3 align="left">Development Tools</h3>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,jupyter" />
+</p>
