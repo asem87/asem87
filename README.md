@@ -64,3 +64,42 @@ majoring in Artificial Intelligence.
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vscode,jupyter" />
 </p>
+
+---
+
+<h2 align="left">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">E-Commerce Customer Value & Purchase Prediction</h3>
+<div align="center">
+<p>
+A Data Science project focused on analyzing customer behavior
+and predicting repeat purchases using Machine Learning.
+</p>
+<b>Technologies:</b> Python, Pandas, Scikit-learn, Machine Learning
+<br><br>
+<a href="https://github.com/asem87/DEPI-E-Commerce-Customer-Value-Prediction">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</div>
+</td>
+
+<td width="50%">
+<h3 align="center">Agentic RAG Assistant</h3>
+<div align="center">
+<p>
+An AI-powered assistant designed to answer university
+academic regulations using Retrieval-Augmented Generation
+and AI Agents.
+</p>
+<b>Technologies:</b> Python, NLP, RAG, AI Agents
+<br><br>
+<a href="https://github.com/moha-yasser/-Agentic-RAG-Assistant-for-University-Academic-Regulations">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</div>
+</td>
+</tr>
+</table>
