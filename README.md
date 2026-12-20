@@ -103,3 +103,16 @@ and AI Agents.
 </td>
 </tr>
 </table>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=asem87&show_icons=true&theme=transparent&hide_border=true&title_color=3498db&icon_color=3498db&text_color=ffffff" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asem87&layout=compact&theme=transparent&hide_border=true&title_color=3498db&text_color=ffffff" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=asem87&theme=transparent&hide_border=true&ring=3498db&fire=3498db&currStreakLabel=3498db"/>
+</p>
