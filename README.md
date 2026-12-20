@@ -11,3 +11,26 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3498DB&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%40+AASTMT;Passionate+about+Data+Science+%26+AI;Machine+Learning+%7C+Deep+Learning+%7C+NLP" />
 </p>
+
+---
+
+<h2 align="left">👨‍💻 About Me</h2>
+
+<p align="left">
+I'm Assem Abdelgawad, a Computer Science student at 
+the Arab Academy for Science, Technology and Maritime Transport (AASTMT),
+majoring in Artificial Intelligence.
+
+<br><br>
+
+- 🎓 Studying Computer Science & Artificial Intelligence.
+- 📊 Interested in Data Science and Machine Learning.
+- 🤖 Exploring Deep Learning, NLP, and AI Engineering.
+- 🧠 Experienced in building ML and AI projects.
+- 🚀 Always learning and building intelligent solutions.
+- 🎯 Goal: Becoming a professional Data Scientist & AI Engineer.
+
+<br>
+
+💡 <b>My Philosophy:</b> Turning data into knowledge and knowledge into impact.
+</p>
